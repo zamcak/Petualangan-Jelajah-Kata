@@ -1,0 +1,294 @@
+.contoh-text {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+  .math-card {
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  .title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  .content p {
+    margin: 10px 0;
+    font-size: 20px;
+  }
+
+  .addition span,
+  .multiplication span {
+    font-weight: bold;
+    color: #ffe082;
+  }
+
+  .arrow {
+    font-size: 24px;
+    margin: 10px 0;
+  }
+
+  .meaning {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+
+
+  
+  /* ========================================
+   GRAMMAR / MATERI BAHASA INDONESIA CSS
+   ======================================== */
+
+/* Grammar Card */
+.grammar-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.grammar-header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.grammar-icon {
+  font-size: 28px;
+}
+
+.grammar-header h3 {
+  color: white;
+  font-size: 18px;
+  margin: 0;
+}
+
+.grammar-content {
+  padding: 20px;
+}
+
+.grammar-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+  text-align: center;
+  background: #f0f7ff;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* Ciri Item */
+.ciri-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  transition: all 0.3s;
+}
+
+.ciri-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.ciri-icon {
+  font-size: 24px;
+  min-width: 40px;
+}
+
+.ciri-text {
+  flex: 1;
+}
+
+.ciri-text strong {
+  font-size: 16px;
+  color: #667eea;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.ciri-text p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.contoh-box {
+  background: #e8f5e9;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #2e7d32;
+}
+
+.contoh {
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+/* Contoh List Vertical */
+.contoh-list-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contoh-item-vertical {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.contoh-item-vertical:hover {
+  transform: translateX(5px);
+  background: #f0f0ff;
+}
+
+.contoh-icon {
+  font-size: 28px;
+  min-width: 45px;
+  text-align: center;
+}
+
+.contoh-detail {
+  flex: 1;
+}
+
+.contoh-kata {
+  font-weight: bold;
+  font-size: 16px;
+  color: #667eea;
+  display: inline-block;
+  background: #e8eaf6;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+.contoh-kalimat {
+  font-size: 14px;
+  color: #555;
+}
+
+.contoh-kalimat b {
+  color: #764ba2;
+}
+
+/* Kalimat Lengkap Box */
+.kalimat-lengkap-box {
+  background: linear-gradient(135deg, #667eea10, #764ba210);
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+  border: 1px solid #667eea30;
+}
+
+.kalimat-lengkap-title {
+  text-align: center;
+  font-weight: bold;
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.kalimat-lengkap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px;
+  background: white;
+  border-radius: 12px;
+}
+
+.spok-s {
+  background: #4CAF50;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.spok-p {
+  background: #FF9800;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.spok-o {
+  background: #2196F3;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.spok-k {
+  background: #9C27B0;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .grammar-header h3 {
+    font-size: 16px;
+  }
+  
+  .ciri-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .ciri-icon {
+    text-align: center;
+  }
+  
+  .contoh-item-vertical {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .contoh-kata {
+    display: inline-block;
+    margin-bottom: 5px;
+  }
+  
+  .kalimat-lengkap {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .spok-s, .spok-p, .spok-o, .spok-k {
+    width: fit-content;
+  }
+}
