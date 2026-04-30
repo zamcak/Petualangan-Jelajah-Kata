@@ -74,6 +74,19 @@ export const materiList = [
               </div>
             </div>
             <div class="ciri-item">
+              <div class="ciri-text">
+                <p>Predikat sebagai kata kerja atau kegiatan yang sedang dilakukan. </p>
+                <p>Contoh : </p>
+                <p>
+                  <ul style="padding-left:25px" class="contoh-box">
+                    <li><p>Saya <b>Makan</b></p></li>
+                    <li><p>Ibu <b>Memasak</b></p></li>
+                    <li><p>Ayah <b>Mencuci</b></p></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="ciri-item">
              <div class="ciri-text">
                 <p> Objek sebagai sesuatu yang dikenai pekerjaan. </p>
                 <p>Contoh : </p>
@@ -86,19 +99,7 @@ export const materiList = [
                 </p>
               </div>
             </div>
-            <div class="ciri-item">
-              <div class="ciri-text">
-                <p> Subjek sebagai siapa yaitu orang atau sesuatu yang melakukan kegiatan. </p>
-                <p>Contoh : </p>
-                <p>
-                  <ul style="padding-left:25px" class="contoh-box">
-                    <li><p>Saya</p></li>
-                    <li><p>Ibu</p></li>
-                    <li><p>Ayah</p></li>
-                  </ul>
-                </p>
-              </div>
-            </div>
+            
             <div class="ciri-item">
              <div class="ciri-text">
                 <p> Keterangan sebagai tambahan informasi seperti menjelaskan tempat, waktu, atau cara. </p>
