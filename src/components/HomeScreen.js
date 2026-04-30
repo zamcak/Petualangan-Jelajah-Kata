@@ -77,7 +77,7 @@ const HomeScreen = ({ onNavigate }) => {
           />
         </div>
         <h1 className="welcome-text">Petualangan Jelajah</h1>
-        <h2 className="welcome-text">Kata Sederhana</h2>
+        <h2 className="welcome-text">Kalimat Efektif</h2>
         
        
       </div>

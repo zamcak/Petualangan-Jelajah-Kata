@@ -26,9 +26,9 @@ const DeveloperScreen = ({ onBack }) => {
         <img src="/assets/images/icons/character.png" alt="Developer" className="dev-img" />
         
         <div className="dev-info">
-          <h3>Petualangan Jelajah Kata Sederhana</h3>
+          <h3>Petualangan Jelajah Kalimat Efektif</h3>
           <p className="dev-desc">
-            Aplikasi pembelajaran bahasa Indonesia yang memperkenalkan kata sederhana dan membantu peserta didik memahami dan menulis kata sederhana.
+            Aplikasi pembelajaran bahasa Indonesia yang memperkenalkan Kalimat Efektif dan membantu peserta didik memahami dan menulis kata sederhana.
           </p>
         </div>
 

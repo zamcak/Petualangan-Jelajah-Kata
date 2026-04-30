@@ -36,7 +36,7 @@ const SplashScreen = ({ onFinish }) => {
           alt="Character" 
           className="splash-character"
         />
-        <h1 className="game-title-splash">Petualangan Jelajah Kata Sederhana</h1>
+        <h1 className="game-title-splash">Petualangan Jelajah Kalimat Efektif</h1>
         <p className="game-tagline">Belajar mengenal kata sederhana</p>
         
         <div className="loading-bar">
