@@ -39,13 +39,14 @@ export const materiList = [
                   <ul style="padding-left:25px">
                     <li><p>Menggunakan huruf kapital/huruf besar di awal kalimat</p></li>
                     <li><p>Tersusun atas subjek-predikat-objek-keterangan</p></li>
-                    <li><p>Diakhiri menggunakan tanda titik (.)</p></li>
+                    <li><p>Diakhiri menggunakan tanda baca final yaitu bisa menggunakan tanda tanya (?), tanda seru(!), serta titik(.)</p></li>
                   </ul>
                 </p>
                 <p>Contoh kalimat tidak efektif : </p>
                 <div class="contoh-box"><span class="contoh">Ani pergi ke pasar untuk membeli sayur-sayuran yang akan dimasak oleh ibunya nanti di rumah.</span></div>
                 <p>Contoh kalimat efektif :</p>
                 <div class="contoh-box"><span class="contoh">Ani pergi ke pasar membeli sayur untuk ibunya.</span></div>
+                <div class="contoh-box"><span class="contoh">Mengapa Ibu memasak nasi goreng sore ini?</span></div>
               </div>
             </div>
           </div>
