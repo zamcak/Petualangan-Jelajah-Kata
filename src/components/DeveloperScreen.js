@@ -3,11 +3,11 @@ import soundManager from './SoundManager';
 
 const DeveloperScreen = ({ onBack }) => {
  const teamMembers = [
+   { name: "Dr. Fitri Puji Rahmawati, M.Hum., M.Pd", nim: "", role: "Supervisor", icon: "👩‍🏫", color: "#43e97b" },
+   { name: "Dr. Honest Ummi Kaltsum, M.Hum", nim: "", role: "Academic Advisor", icon: "📚", color: "#fa709a" },
     { name: "Aulia Luthfi Dewi Pramesta", nim: "Q200250022", role: "Lead Developer", icon: "👩‍💻", color: "#667eea" },
     { name: "Tutik Ernawati", nim: "Q200250016", role: "UI/UX Designer", icon: "🎨", color: "#f093fb" },
-    { name: "Erwin Ardianzah", nim: "Q200250018", role: "Game Developer", icon: "🎮", color: "#4facfe" },
-    { name: "Dr. Fitri Puji Rahmawati, M.Hum., M.Pd", nim: "", role: "Supervisor", icon: "👩‍🏫", color: "#43e97b" },
-    { name: "Dr. Honest Ummi Kaltsum, M.Hum", nim: "", role: "Academic Advisor", icon: "📚", color: "#fa709a" }
+    { name: "Erwin Ardianzah", nim: "Q200250018", role: "Game Developer", icon: "🎮", color: "#4facfe" }
   ];
 
   return (
